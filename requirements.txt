@@ -1,0 +1,12 @@
+diffusers==0.25.0
+transformers==4.38.2
+huggingface_hub==0.23.0
+tokenizers==0.15.2
+accelerate==0.27.2
+einops==0.7.0
+cloudpickle
+omegaconf
+gradio==4.24.0
+fvcore
+av
+onnxruntime-gpu

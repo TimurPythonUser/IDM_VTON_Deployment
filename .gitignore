@@ -1,0 +1,3 @@
+output/
+weights/
+download_weights.py
